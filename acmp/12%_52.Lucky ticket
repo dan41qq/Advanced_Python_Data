@@ -1,0 +1,6 @@
+num = str(input())
+a,b,c,d,e,f = [int(x) for x in str(num)]
+if a+b+c==d+e+f:
+    print('YES')
+else:
+    print('NO')
