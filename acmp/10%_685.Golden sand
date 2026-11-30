@@ -1,0 +1,7 @@
+chisla = list(map(int, input().split()))
+ceni = chisla[:3]
+emkosti = chisla[3:]
+ceni.sort()
+emkosti.sort()
+itog = ceni[0]*emkosti[0]+ceni[1]*emkosti[1]+ceni[2]*emkosti[2]
+print(itog)
