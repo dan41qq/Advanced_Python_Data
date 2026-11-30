@@ -1,0 +1,4 @@
+klava = "qwertyuiopasdfghjklzxcvbnmq"
+bukva = input().strip()
+sled = klava.index(bukva)+1
+print(klava[sled])
