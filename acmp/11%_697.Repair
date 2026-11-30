@@ -1,0 +1,6 @@
+l,w,h = map(int,input().split())
+s = 2*(l*h+w*h)
+if s%16==0:
+    print(s//16)
+elif s%16>0:
+    print(s//16+1)
