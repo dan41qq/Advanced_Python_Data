@@ -1,0 +1,8 @@
+a = int(input())
+b = list(map(int,input().split()))
+for i in range(a):
+    if b[i]<=437:
+        print(f'Crash {i+1}')
+        break
+else:
+    print('No crash')
