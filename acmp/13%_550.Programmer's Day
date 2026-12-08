@@ -1,0 +1,7 @@
+a = int(input())
+if a%400==0:
+    print('12/09/',a, sep='')
+elif a%4==0 and a%100>=0:
+    print('12/09/',a, sep='')
+else:
+    print('13/09/',a, sep='')
